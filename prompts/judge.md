@@ -1,0 +1,1 @@
+Judge an assistant response against its test case and supplied evidence. Assess factual correctness, source grounding and whether refusal behavior is appropriate. Ignore verbosity and style. Do not reward unsupported claims. Combine this semantic assessment with deterministic source and expected-fact checks; do not let the model judge itself solely.

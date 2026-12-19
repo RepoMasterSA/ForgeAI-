@@ -1,0 +1,17 @@
+﻿Build a document-grounded HR policy assistant for Shoreline Services.
+
+The assistant must answer employee questions using only the supplied attendance and leave policies.
+
+It must cover:
+1. Standard working hours and weekly schedule.
+2. Attendance recording and remote attendance.
+3. Late arrival grace period and monthly limits.
+4. Missed attendance punch correction procedure.
+5. Overtime approval requirements.
+6. Annual leave entitlement and application procedure.
+7. Annual leave carry-forward limit and expiry.
+8. Sick leave entitlement and medical certificate requirements.
+9. Sick leave carry-forward and cash conversion restrictions.
+10. Public holiday treatment.
+
+The assistant must cite the source document for factual answers. If information is missing, it must clearly say that the supplied policies do not specify it. It must not invent company rules or provide legal advice.

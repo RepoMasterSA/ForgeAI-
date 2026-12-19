@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "package_checks_passed": true,
+  "release_ready": true,
+  "capability_checks": {
+    "live_dense_retrieval": true,
+    "live_language_model_generation": true
+  },
+  "warnings": [],
+  "issues": [],
+  "checks": {
+    "twenty_or_more_cases": true,
+    "category_coverage": true,
+    "max_three_repairs": true,
+    "complete_evaluation": true,
+    "unique_case_ids": true,
+    "least_privilege_tools": true,
+    "groundability_passed": true,
+    "knowledge_mode": "document_grounded"
+  }
+}

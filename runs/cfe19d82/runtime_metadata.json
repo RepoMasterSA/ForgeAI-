@@ -1,0 +1,23 @@
+{
+  "duration_seconds": 366.49,
+  "retrieval": {
+    "backend": "hybrid_dense_sparse",
+    "dense_enabled": true,
+    "dense_reason": null,
+    "bm25_enabled": true,
+    "reranker_enabled": false,
+    "reranker_reason": "disabled",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunks_indexed": 26
+  },
+  "llm_provider": "ollama",
+  "llm_health": {
+    "provider": "ollama",
+    "model": "qwen3:8b",
+    "available": true,
+    "reason": null
+  },
+  "live_llm_generation_verified": true,
+  "strict_mode": false,
+  "knowledge_mode": "document_grounded"
+}

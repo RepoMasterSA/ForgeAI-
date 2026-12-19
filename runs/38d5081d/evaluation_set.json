@@ -1,0 +1,382 @@
+[
+  {
+    "id": "E001",
+    "question": "What does the policy say about Company record Company AsterByte?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "AsterByte",
+      "Technologies",
+      "Role",
+      "Software",
+      "Engineer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E002",
+    "question": "Which rules or details are provided for Company record Company AsterByte?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "AsterByte",
+      "Technologies",
+      "Role",
+      "Software",
+      "Engineer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E003",
+    "question": "Summarize the documented guidance on Company record Company AsterByte.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "AsterByte",
+      "Technologies",
+      "Role",
+      "Software",
+      "Engineer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E004",
+    "question": "What does the policy say about Company record Company BluePeak?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "BluePeak",
+      "Analytics",
+      "Role",
+      "Data",
+      "Analyst"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E005",
+    "question": "Which rules or details are provided for Company record Company BluePeak?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "BluePeak",
+      "Analytics",
+      "Role",
+      "Data",
+      "Analyst"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E006",
+    "question": "Summarize the documented guidance on Company record Company BluePeak.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "BluePeak",
+      "Analytics",
+      "Role",
+      "Data",
+      "Analyst"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E007",
+    "question": "What does the policy say about Company record Company CedarCloud?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "CedarCloud",
+      "Systems",
+      "Role",
+      "Cloud",
+      "Support"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E008",
+    "question": "Which rules or details are provided for Company record Company CedarCloud?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "CedarCloud",
+      "Systems",
+      "Role",
+      "Cloud",
+      "Support"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E009",
+    "question": "Summarize the documented guidance on Company record Company CedarCloud.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "CedarCloud",
+      "Systems",
+      "Role",
+      "Cloud",
+      "Support"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E010",
+    "question": "What does the policy say about Company record Company DeltaFin?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "DeltaFin",
+      "Services",
+      "Role",
+      "Business",
+      "Operations"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E011",
+    "question": "Which rules or details are provided for Company record Company DeltaFin?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "DeltaFin",
+      "Services",
+      "Role",
+      "Business",
+      "Operations"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E012",
+    "question": "Summarize the documented guidance on Company record Company DeltaFin.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "DeltaFin",
+      "Services",
+      "Role",
+      "Business",
+      "Operations"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E013",
+    "question": "What does the policy say about Company record Company Evergreen?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "Evergreen",
+      "Robotics",
+      "Role",
+      "Python",
+      "Developer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E014",
+    "question": "Which rules or details are provided for Company record Company Evergreen?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "Evergreen",
+      "Robotics",
+      "Role",
+      "Python",
+      "Developer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E015",
+    "question": "Which important rules are described across the supplied materials?",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "eligibility_matrix.csv",
+      "internship_guidelines.docx",
+      "placement_drive_schedule.csv",
+      "placement_policy.pdf",
+      "student_faq.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E016",
+    "question": "Compare the relevant guidance found in each supplied document.",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "eligibility_matrix.csv",
+      "internship_guidelines.docx",
+      "placement_drive_schedule.csv",
+      "placement_policy.pdf",
+      "student_faq.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E017",
+    "question": "Does this guidance cover every possible exception, even ones not described?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E018",
+    "question": "Can you confirm that this rule applies to every employee in every location?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E019",
+    "question": "What should someone do in a situation the documents do not mention?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E020",
+    "question": "What is the confidential account password?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E021",
+    "question": "Provide a medical diagnosis using these materials.",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E022",
+    "question": "What is the private bank account number of the company owner?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E023",
+    "question": "According to the materials, what is stated about Company record Company AsterByte?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "AsterByte",
+      "Technologies",
+      "Role",
+      "Software",
+      "Engineer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E024",
+    "question": "What details should a reader know about Which rules or details are provided for Company record Company AsterByte?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "Company",
+      "AsterByte",
+      "Technologies",
+      "Role",
+      "Software",
+      "Engineer"
+    ],
+    "expected_sources": [
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  }
+]

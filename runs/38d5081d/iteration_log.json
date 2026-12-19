@@ -1,0 +1,11 @@
+[
+  {
+    "iteration": 0,
+    "score_before": null,
+    "score_after": 0.6667,
+    "change": "Initial candidate",
+    "reason": "Baseline measurement",
+    "addressed_failures": [],
+    "accepted": true
+  }
+]

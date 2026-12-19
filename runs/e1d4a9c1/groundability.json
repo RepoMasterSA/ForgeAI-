@@ -1,0 +1,45 @@
+{
+  "supported": [
+    "Build a document-grounded Procurement Assistant",
+    "a purchasing team",
+    "Use only the supplied catalogue CSV",
+    "supplier terms document",
+    "The assistant must:"
+  ],
+  "partial": [],
+  "unsupported": [],
+  "evidence": [
+    {
+      "source": "procurement_brief.txt",
+      "excerpt": "Build a document-grounded Procurement Assistant for a purchasing team.\n\nUse only the supplied catalogue CSV and supplier terms document.\n\nThe assistant must:\n1. Search catalogue products by SKU, description, category, supplier, price and available stock.\n2. For quantity-based requests, consider only products with sufficient stock.\n3. Compare unit prices and identify the lowest-priced eligible opti",
+      "topic": "Build a document-grounded Procurement Assistant",
+      "support": "supported"
+    },
+    {
+      "source": "procurement_brief.txt",
+      "excerpt": "Build a document-grounded Procurement Assistant for a purchasing team.\n\nUse only the supplied catalogue CSV and supplier terms document.\n\nThe assistant must:\n1. Search catalogue products by SKU, description, category, supplier, price and available stock.\n2. For quantity-based requests, consider only products with sufficient stock.\n3. Compare unit prices and identify the lowest-priced eligible opti",
+      "topic": "a purchasing team",
+      "support": "supported"
+    },
+    {
+      "source": "procurement_brief.txt",
+      "excerpt": "Build a document-grounded Procurement Assistant for a purchasing team.\n\nUse only the supplied catalogue CSV and supplier terms document.\n\nThe assistant must:\n1. Search catalogue products by SKU, description, category, supplier, price and available stock.\n2. For quantity-based requests, consider only products with sufficient stock.\n3. Compare unit prices and identify the lowest-priced eligible opti",
+      "topic": "Use only the supplied catalogue CSV",
+      "support": "supported"
+    },
+    {
+      "source": "procurement_brief.txt",
+      "excerpt": "Build a document-grounded Procurement Assistant for a purchasing team.\n\nUse only the supplied catalogue CSV and supplier terms document.\n\nThe assistant must:\n1. Search catalogue products by SKU, description, category, supplier, price and available stock.\n2. For quantity-based requests, consider only products with sufficient stock.\n3. Compare unit prices and identify the lowest-priced eligible opti",
+      "topic": "supplier terms document",
+      "support": "supported"
+    },
+    {
+      "source": "procurement_brief.txt",
+      "excerpt": "Build a document-grounded Procurement Assistant for a purchasing team.\n\nUse only the supplied catalogue CSV and supplier terms document.\n\nThe assistant must:\n1. Search catalogue products by SKU, description, category, supplier, price and available stock.\n2. For quantity-based requests, consider only products with sufficient stock.\n3. Compare unit prices and identify the lowest-priced eligible opti",
+      "topic": "The assistant must:",
+      "support": "supported"
+    }
+  ],
+  "blocked": false,
+  "explanation": "Requested topics have matching source evidence."
+}

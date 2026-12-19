@@ -1,0 +1,45 @@
+{
+  "supported": [
+    "Build a document-grounded Campus Placement",
+    "Internship Assistant",
+    "Northbridge Institute of Technology",
+    "Use only the supplied placement policy",
+    "internship guidelines"
+  ],
+  "partial": [],
+  "unsupported": [],
+  "evidence": [
+    {
+      "source": "placement_policy.pdf",
+      "excerpt": "Northbridge Institute of Technology\nCampus Placement Policy \u2014 Version 2.1\nPurpose and scope\nThis policy applies to final-year undergraduate students registered with the Career Development\nOffice (CDO). It describes placement eligibility, student responsibilities and offer-handling rules.\nEligibility\nA student may participate in campus placement drives when they have completed registration with\nthe",
+      "topic": "Build a document-grounded Campus Placement",
+      "support": "supported"
+    },
+    {
+      "source": "internship_guidelines.docx",
+      "excerpt": "Upload the internship confirmation letter or email and the institute internship registration form. If the organisation does not issue a formal letter, the confirmation email may be submitted.",
+      "topic": "Internship Assistant",
+      "support": "supported"
+    },
+    {
+      "source": "internship_guidelines.docx",
+      "excerpt": "Northbridge Institute of Technology",
+      "topic": "Northbridge Institute of Technology",
+      "support": "supported"
+    },
+    {
+      "source": "placement_policy.pdf",
+      "excerpt": "Northbridge Institute of Technology\nCampus Placement Policy \u2014 Version 2.1\nPurpose and scope\nThis policy applies to final-year undergraduate students registered with the Career Development\nOffice (CDO). It describes placement eligibility, student responsibilities and offer-handling rules.\nEligibility\nA student may participate in campus placement drives when they have completed registration with\nthe",
+      "topic": "Use only the supplied placement policy",
+      "support": "supported"
+    },
+    {
+      "source": "internship_guidelines.docx",
+      "excerpt": "Working hours, attendance and leave during an internship are governed by the host organisation. The institute does not set a universal daily attendance schedule for all internship hosts.",
+      "topic": "internship guidelines",
+      "support": "supported"
+    }
+  ],
+  "blocked": false,
+  "explanation": "Requested topics have matching source evidence."
+}

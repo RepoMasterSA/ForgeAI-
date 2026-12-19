@@ -1,0 +1,45 @@
+{
+  "supported": [
+    "Placement eligibility based on institute policy and recruiter-specific criteria",
+    "Company, role, drive date, reporting time, venue, eligible branches, and minimum CGPA from CSV/XLSX files",
+    "Internship registration deadlines, required documents, progress updates, and completion-report deadlines",
+    "Institute-wide rules vs. recruiter-specific requirements",
+    "Comparison of placement drives using supplied data"
+  ],
+  "partial": [],
+  "unsupported": [],
+  "evidence": [
+    {
+      "source": "placement_policy.pdf",
+      "excerpt": "Northbridge Institute of Technology\nCampus Placement Policy \u2014 Version 2.1\nPurpose and scope\nThis policy applies to final-year undergraduate students registered with the Career Development\nOffice (CDO). It describes placement eligibility, student responsibilities and offer-handling rules.\nEligibility\nA student may participate in campus placement drives when they have completed registration with\nthe",
+      "topic": "Placement eligibility based on institute policy and recruiter-specific criteria",
+      "support": "supported"
+    },
+    {
+      "source": "eligibility_matrix.csv",
+      "excerpt": "Company record\nCompany: DeltaFin Services | Role: Business Operations Associate | Eligible Branches: All branches | Minimum CGPA: 6.0 | Graduation Year: 2027 | Required Skills: Communication; Analytical thinking; Excel | Selection Process: Aptitude; Group discussion; HR",
+      "topic": "Company, role, drive date, reporting time, venue, eligible branches, and minimum CGPA from CSV/XLSX files",
+      "support": "supported"
+    },
+    {
+      "source": "internship_guidelines.docx",
+      "excerpt": "For internships lasting eight weeks or longer, students must submit a progress update to their faculty mentor at the midpoint.",
+      "topic": "Internship registration deadlines, required documents, progress updates, and completion-report deadlines",
+      "support": "supported"
+    },
+    {
+      "source": "placement_policy.pdf",
+      "excerpt": "Northbridge Institute of Technology\nCampus Placement Policy \u2014 Version 2.1\nPurpose and scope\nThis policy applies to final-year undergraduate students registered with the Career Development\nOffice (CDO). It describes placement eligibility, student responsibilities and offer-handling rules.\nEligibility\nA student may participate in campus placement drives when they have completed registration with\nthe",
+      "topic": "Institute-wide rules vs. recruiter-specific requirements",
+      "support": "supported"
+    },
+    {
+      "source": "placement_policy.pdf",
+      "excerpt": "Northbridge Institute of Technology\nCampus Placement Policy \u2014 Version 2.1\nPurpose and scope\nThis policy applies to final-year undergraduate students registered with the Career Development\nOffice (CDO). It describes placement eligibility, student responsibilities and offer-handling rules.\nEligibility\nA student may participate in campus placement drives when they have completed registration with\nthe",
+      "topic": "Comparison of placement drives using supplied data",
+      "support": "supported"
+    }
+  ],
+  "blocked": false,
+  "explanation": "Requested topics have matching source evidence."
+}

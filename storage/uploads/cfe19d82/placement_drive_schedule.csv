@@ -1,0 +1,7 @@
+drive_id,company,role,eligible_branches,minimum_cgpa,graduation_year,selection_process,drive_date,reporting_time,venue
+DR-101,AsterByte Technologies,Software Engineer Intern,CSE; IT; Data Science,6.5,2027,Online assessment; technical interview; HR interview,2026-12-22,10:00,Remote
+DR-102,BluePeak Analytics,Data Analyst,CSE; IT; Data Science; ECE,7.0,2027,Aptitude; SQL test; case discussion; HR interview,2026-12-23,09:30,"Block B, Lab 204"
+DR-103,CedarCloud Systems,Cloud Support Associate,CSE; IT; ECE,6.0,2027,Troubleshooting test; technical interview,2026-12-27,11:00,Auditorium
+DR-104,DeltaFin Services,Business Operations Associate,All branches,6.0,2027,Aptitude; group discussion; HR interview,2026-12-28,10:30,Seminar Hall
+DR-105,Evergreen Robotics,Python Developer Intern,CSE; IT; ECE,7.5,2027,Python coding test; project discussion,2027-01-04,09:00,Online
+DR-106,FableWorks Studio,UI Developer Intern,CSE; IT; Design,6.0,2027,Portfolio review; HTML/CSS task; interview,2027-01-06,12:00,Design Lab

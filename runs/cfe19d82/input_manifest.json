@@ -1,0 +1,16 @@
+{
+  "paths": [
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/cfe19d82/internship_guidelines.docx",
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/cfe19d82/placement_drive_schedule.csv",
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/cfe19d82/placement_policy.pdf",
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/cfe19d82/student_faq.txt",
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/cfe19d82/eligibility_matrix.csv"
+  ],
+  "source_files": [
+    "eligibility_matrix.csv",
+    "internship_guidelines.docx",
+    "placement_drive_schedule.csv",
+    "placement_policy.pdf",
+    "student_faq.txt"
+  ]
+}

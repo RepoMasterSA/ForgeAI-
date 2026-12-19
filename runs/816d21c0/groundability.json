@@ -1,0 +1,80 @@
+{
+  "supported": [
+    "Standard working hours and weekly schedule.",
+    "Attendance recording and remote attendance.",
+    "Late arrival grace period and monthly limits.",
+    "Missed attendance punch correction procedure.",
+    "Overtime approval requirements.",
+    "Annual leave entitlement and application procedure.",
+    "Annual leave carry-forward limit and expiry.",
+    "Sick leave entitlement and medical certificate requirements.",
+    "Sick leave carry-forward and cash conversion restrictions.",
+    "Public holiday treatment."
+  ],
+  "partial": [],
+  "unsupported": [],
+  "evidence": [
+    {
+      "source": "attendance_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Attendance Policy (sample synthetic policy)\n\nThe standard office schedule is 9:30 AM to 6:00 PM, Monday through Friday, with a 45-minute lunch break. Employees must record attendance using the approved attendance portal. A grace period of ten minutes is permitted up to three times in a calendar month. Further late arrivals are recorded as half-day attendance exceptions and r",
+      "topic": "Standard working hours and weekly schedule.",
+      "support": "supported"
+    },
+    {
+      "source": "attendance_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Attendance Policy (sample synthetic policy)\n\nThe standard office schedule is 9:30 AM to 6:00 PM, Monday through Friday, with a 45-minute lunch break. Employees must record attendance using the approved attendance portal. A grace period of ten minutes is permitted up to three times in a calendar month. Further late arrivals are recorded as half-day attendance exceptions and r",
+      "topic": "Attendance recording and remote attendance.",
+      "support": "supported"
+    },
+    {
+      "source": "attendance_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Attendance Policy (sample synthetic policy)\n\nThe standard office schedule is 9:30 AM to 6:00 PM, Monday through Friday, with a 45-minute lunch break. Employees must record attendance using the approved attendance portal. A grace period of ten minutes is permitted up to three times in a calendar month. Further late arrivals are recorded as half-day attendance exceptions and r",
+      "topic": "Late arrival grace period and monthly limits.",
+      "support": "supported"
+    },
+    {
+      "source": "attendance_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Attendance Policy (sample synthetic policy)\n\nThe standard office schedule is 9:30 AM to 6:00 PM, Monday through Friday, with a 45-minute lunch break. Employees must record attendance using the approved attendance portal. A grace period of ten minutes is permitted up to three times in a calendar month. Further late arrivals are recorded as half-day attendance exceptions and r",
+      "topic": "Missed attendance punch correction procedure.",
+      "support": "supported"
+    },
+    {
+      "source": "attendance_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Attendance Policy (sample synthetic policy)\n\nThe standard office schedule is 9:30 AM to 6:00 PM, Monday through Friday, with a 45-minute lunch break. Employees must record attendance using the approved attendance portal. A grace period of ten minutes is permitted up to three times in a calendar month. Further late arrivals are recorded as half-day attendance exceptions and r",
+      "topic": "Overtime approval requirements.",
+      "support": "supported"
+    },
+    {
+      "source": "leave_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Leave Policy (sample synthetic policy)\n\nEmployees receive 18 days of paid annual leave per calendar year. Annual leave should be requested through the HR portal at least five working days before the first requested day. Managers approve requests based on staffing requirements. Unused annual leave may be carried forward up to a maximum of five days, and carried days must be u",
+      "topic": "Annual leave entitlement and application procedure.",
+      "support": "supported"
+    },
+    {
+      "source": "leave_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Leave Policy (sample synthetic policy)\n\nEmployees receive 18 days of paid annual leave per calendar year. Annual leave should be requested through the HR portal at least five working days before the first requested day. Managers approve requests based on staffing requirements. Unused annual leave may be carried forward up to a maximum of five days, and carried days must be u",
+      "topic": "Annual leave carry-forward limit and expiry.",
+      "support": "supported"
+    },
+    {
+      "source": "leave_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Leave Policy (sample synthetic policy)\n\nEmployees receive 18 days of paid annual leave per calendar year. Annual leave should be requested through the HR portal at least five working days before the first requested day. Managers approve requests based on staffing requirements. Unused annual leave may be carried forward up to a maximum of five days, and carried days must be u",
+      "topic": "Sick leave entitlement and medical certificate requirements.",
+      "support": "supported"
+    },
+    {
+      "source": "leave_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Leave Policy (sample synthetic policy)\n\nEmployees receive 18 days of paid annual leave per calendar year. Annual leave should be requested through the HR portal at least five working days before the first requested day. Managers approve requests based on staffing requirements. Unused annual leave may be carried forward up to a maximum of five days, and carried days must be u",
+      "topic": "Sick leave carry-forward and cash conversion restrictions.",
+      "support": "supported"
+    },
+    {
+      "source": "leave_policy.md",
+      "excerpt": "# Shoreline Services \u2014 Leave Policy (sample synthetic policy)\n\nEmployees receive 18 days of paid annual leave per calendar year. Annual leave should be requested through the HR portal at least five working days before the first requested day. Managers approve requests based on staffing requirements. Unused annual leave may be carried forward up to a maximum of five days, and carried days must be u",
+      "topic": "Public holiday treatment.",
+      "support": "supported"
+    }
+  ],
+  "blocked": false,
+  "explanation": "Requested topics have matching source evidence."
+}

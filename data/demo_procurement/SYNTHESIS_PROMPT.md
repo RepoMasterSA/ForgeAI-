@@ -1,0 +1,2 @@
+# Procurement demonstration source synthesis prompt
+Create a small fictional marine spare-parts catalogue with SKU, description, category, unit price, stock quantity and supplier columns, plus supplier terms covering lead time, expedited fee, payment terms and returns. Use consistent fictional data. The dataset must support CSV lookup, arithmetic and cross-document question-answering tests. Do not represent the prices or terms as real supplier offers.

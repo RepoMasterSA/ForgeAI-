@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/e1d4a9c1/catalogue.csv",
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/e1d4a9c1/procurement_brief.txt",
+    "/Users/umika/Downloads/ForgeAI_Final 2/storage/uploads/e1d4a9c1/supplier_terms.md"
+  ],
+  "source_files": [
+    "catalogue.csv",
+    "procurement_brief.txt",
+    "supplier_terms.md"
+  ]
+}

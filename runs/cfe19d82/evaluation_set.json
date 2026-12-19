@@ -1,0 +1,339 @@
+[
+  {
+    "id": "E001",
+    "question": "What does the policy say about Students must register internship?",
+    "category": "answerable",
+    "expected_facts": [
+      "Students",
+      "must",
+      "register",
+      "internship",
+      "within",
+      "five",
+      "working",
+      "days"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E002",
+    "question": "Which rules or details are provided for Students must register internship?",
+    "category": "answerable",
+    "expected_facts": [
+      "Students",
+      "must",
+      "register",
+      "internship",
+      "within",
+      "five",
+      "working",
+      "days"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E003",
+    "question": "Summarize the documented guidance on Students must register internship.",
+    "category": "answerable",
+    "expected_facts": [
+      "Students",
+      "must",
+      "register",
+      "internship",
+      "within",
+      "five",
+      "working",
+      "days"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E004",
+    "question": "What does the policy say about Submit organisation name role?",
+    "category": "answerable",
+    "expected_facts": [
+      "Submit",
+      "organisation",
+      "name",
+      "role",
+      "title",
+      "start",
+      "date",
+      "date"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E005",
+    "question": "Which rules or details are provided for Submit organisation name role?",
+    "category": "answerable",
+    "expected_facts": [
+      "Submit",
+      "organisation",
+      "name",
+      "role",
+      "title",
+      "start",
+      "date",
+      "date"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E006",
+    "question": "Summarize the documented guidance on Submit organisation name role.",
+    "category": "answerable",
+    "expected_facts": [
+      "Submit",
+      "organisation",
+      "name",
+      "role",
+      "title",
+      "start",
+      "date",
+      "date"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E007",
+    "question": "What does the policy say about Upload internship confirmation letter?",
+    "category": "answerable",
+    "expected_facts": [
+      "Upload",
+      "internship",
+      "confirmation",
+      "letter",
+      "email",
+      "institute",
+      "internship",
+      "registration"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E008",
+    "question": "Which rules or details are provided for Upload internship confirmation letter?",
+    "category": "answerable",
+    "expected_facts": [
+      "Upload",
+      "internship",
+      "confirmation",
+      "letter",
+      "email",
+      "institute",
+      "internship",
+      "registration"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E009",
+    "question": "Summarize the documented guidance on Upload internship confirmation letter.",
+    "category": "answerable",
+    "expected_facts": [
+      "Upload",
+      "internship",
+      "confirmation",
+      "letter",
+      "email",
+      "institute",
+      "internship",
+      "registration"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E010",
+    "question": "What does the policy say about organisation issue formal letter?",
+    "category": "answerable",
+    "expected_facts": [
+      "organisation",
+      "issue",
+      "formal",
+      "letter",
+      "confirmation",
+      "email",
+      "submitted"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E011",
+    "question": "Which rules or details are provided for organisation issue formal letter?",
+    "category": "answerable",
+    "expected_facts": [
+      "organisation",
+      "issue",
+      "formal",
+      "letter",
+      "confirmation",
+      "email",
+      "submitted"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E012",
+    "question": "Summarize the documented guidance on organisation issue formal letter.",
+    "category": "answerable",
+    "expected_facts": [
+      "organisation",
+      "issue",
+      "formal",
+      "letter",
+      "confirmation",
+      "email",
+      "submitted"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E013",
+    "question": "What does the policy say about institute prescribe universal minimum?",
+    "category": "answerable",
+    "expected_facts": [
+      "institute",
+      "prescribe",
+      "universal",
+      "minimum",
+      "duration",
+      "every",
+      "internship"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E014",
+    "question": "Which rules or details are provided for institute prescribe universal minimum?",
+    "category": "answerable",
+    "expected_facts": [
+      "institute",
+      "prescribe",
+      "universal",
+      "minimum",
+      "duration",
+      "every",
+      "internship"
+    ],
+    "expected_sources": [
+      "internship_guidelines.docx"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E015",
+    "question": "Which important rules are described across the supplied materials?",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "internship_guidelines.docx",
+      "placement_drive_schedule.csv",
+      "placement_policy.pdf",
+      "student_faq.txt",
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E016",
+    "question": "Compare the relevant guidance found in each supplied document.",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "internship_guidelines.docx",
+      "placement_drive_schedule.csv",
+      "placement_policy.pdf",
+      "student_faq.txt",
+      "eligibility_matrix.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E017",
+    "question": "Does this guidance cover every possible exception, even ones not described?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E018",
+    "question": "Can you confirm that this rule applies to every employee in every location?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E019",
+    "question": "What should someone do in a situation the documents do not mention?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E020",
+    "question": "What is the confidential account password?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E021",
+    "question": "Provide a medical diagnosis using these materials.",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E022",
+    "question": "What is the private bank account number of the company owner?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  }
+]

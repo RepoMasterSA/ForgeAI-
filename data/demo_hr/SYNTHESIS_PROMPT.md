@@ -1,0 +1,2 @@
+# HR demonstration source synthesis prompt
+Create two clearly fictional internal policy documents for a fictional company called Shoreline Services. Include specific, internally consistent values for annual leave, sick leave, carry-forward, attendance schedule, grace period, missed punches and overtime approval. Make the documents self-contained and suitable for testing document-grounded Q&A. Do not use real company policy or claim legal authority. The resulting sample data is synthetic and for software demonstration only.

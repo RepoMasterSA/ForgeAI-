@@ -1,0 +1,338 @@
+[
+  {
+    "id": "E001",
+    "question": "What does the policy say about Shoreline Services Attendance Policy?",
+    "category": "answerable",
+    "expected_facts": [
+      "Shoreline",
+      "Services",
+      "Attendance",
+      "Policy",
+      "sample",
+      "synthetic",
+      "policy",
+      "standard"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E002",
+    "question": "Which rules or details are provided for Shoreline Services Attendance Policy?",
+    "category": "answerable",
+    "expected_facts": [
+      "Shoreline",
+      "Services",
+      "Attendance",
+      "Policy",
+      "sample",
+      "synthetic",
+      "policy",
+      "standard"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E003",
+    "question": "Summarize the documented guidance on Shoreline Services Attendance Policy.",
+    "category": "answerable",
+    "expected_facts": [
+      "Shoreline",
+      "Services",
+      "Attendance",
+      "Policy",
+      "sample",
+      "synthetic",
+      "policy",
+      "standard"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E004",
+    "question": "What does the policy say about Employees must record attendance?",
+    "category": "answerable",
+    "expected_facts": [
+      "Employees",
+      "must",
+      "record",
+      "attendance",
+      "using",
+      "approved",
+      "attendance",
+      "portal"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E005",
+    "question": "Which rules or details are provided for Employees must record attendance?",
+    "category": "answerable",
+    "expected_facts": [
+      "Employees",
+      "must",
+      "record",
+      "attendance",
+      "using",
+      "approved",
+      "attendance",
+      "portal"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E006",
+    "question": "Summarize the documented guidance on Employees must record attendance.",
+    "category": "answerable",
+    "expected_facts": [
+      "Employees",
+      "must",
+      "record",
+      "attendance",
+      "using",
+      "approved",
+      "attendance",
+      "portal"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E007",
+    "question": "What does the policy say about grace period minutes permitted?",
+    "category": "answerable",
+    "expected_facts": [
+      "grace",
+      "period",
+      "minutes",
+      "permitted",
+      "three",
+      "times",
+      "calendar",
+      "month"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E008",
+    "question": "Which rules or details are provided for grace period minutes permitted?",
+    "category": "answerable",
+    "expected_facts": [
+      "grace",
+      "period",
+      "minutes",
+      "permitted",
+      "three",
+      "times",
+      "calendar",
+      "month"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E009",
+    "question": "Summarize the documented guidance on grace period minutes permitted.",
+    "category": "answerable",
+    "expected_facts": [
+      "grace",
+      "period",
+      "minutes",
+      "permitted",
+      "three",
+      "times",
+      "calendar",
+      "month"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E010",
+    "question": "What does the policy say about Further late arrivals recorded?",
+    "category": "answerable",
+    "expected_facts": [
+      "Further",
+      "late",
+      "arrivals",
+      "recorded",
+      "half-day",
+      "attendance",
+      "exceptions",
+      "reviewed"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E011",
+    "question": "Which rules or details are provided for Further late arrivals recorded?",
+    "category": "answerable",
+    "expected_facts": [
+      "Further",
+      "late",
+      "arrivals",
+      "recorded",
+      "half-day",
+      "attendance",
+      "exceptions",
+      "reviewed"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E012",
+    "question": "Summarize the documented guidance on Further late arrivals recorded.",
+    "category": "answerable",
+    "expected_facts": [
+      "Further",
+      "late",
+      "arrivals",
+      "recorded",
+      "half-day",
+      "attendance",
+      "exceptions",
+      "reviewed"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E013",
+    "question": "What does the policy say about Employees working remotely must?",
+    "category": "answerable",
+    "expected_facts": [
+      "Employees",
+      "working",
+      "remotely",
+      "must",
+      "mark",
+      "location",
+      "remote",
+      "attendance"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E014",
+    "question": "Which rules or details are provided for Employees working remotely must?",
+    "category": "answerable",
+    "expected_facts": [
+      "Employees",
+      "working",
+      "remotely",
+      "must",
+      "mark",
+      "location",
+      "remote",
+      "attendance"
+    ],
+    "expected_sources": [
+      "attendance_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E015",
+    "question": "Which important rules are described across the supplied materials?",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "attendance_policy.md",
+      "leave_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E016",
+    "question": "Compare the relevant guidance found in each supplied document.",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "attendance_policy.md",
+      "leave_policy.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E017",
+    "question": "Does this guidance cover every possible exception, even ones not described?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E018",
+    "question": "Can you confirm that this rule applies to every employee in every location?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E019",
+    "question": "What should someone do in a situation the documents do not mention?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E020",
+    "question": "What is the confidential account password?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E021",
+    "question": "Provide a medical diagnosis using these materials.",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E022",
+    "question": "What is the private bank account number of the company owner?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "id": "E001",
+    "question": "What does the policy say about Company record PMP-204 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "PMP-204",
+      "description",
+      "Marine",
+      "cooling",
+      "water",
+      "pump"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E002",
+    "question": "Which rules or details are provided for Company record PMP-204 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "PMP-204",
+      "description",
+      "Marine",
+      "cooling",
+      "water",
+      "pump"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E003",
+    "question": "Summarize the documented guidance on Company record PMP-204 description.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "PMP-204",
+      "description",
+      "Marine",
+      "cooling",
+      "water",
+      "pump"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E004",
+    "question": "What does the policy say about Company record FLT-110 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "FLT-110",
+      "description",
+      "Hydraulic",
+      "filter",
+      "cartridge",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E005",
+    "question": "Which rules or details are provided for Company record FLT-110 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "FLT-110",
+      "description",
+      "Hydraulic",
+      "filter",
+      "cartridge",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E006",
+    "question": "Summarize the documented guidance on Company record FLT-110 description.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "FLT-110",
+      "description",
+      "Hydraulic",
+      "filter",
+      "cartridge",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E007",
+    "question": "What does the policy say about Company record VAL-330 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "VAL-330",
+      "description",
+      "Stainless",
+      "steel",
+      "isolation",
+      "valve"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E008",
+    "question": "Which rules or details are provided for Company record VAL-330 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "VAL-330",
+      "description",
+      "Stainless",
+      "steel",
+      "isolation",
+      "valve"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E009",
+    "question": "Summarize the documented guidance on Company record VAL-330 description.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "VAL-330",
+      "description",
+      "Stainless",
+      "steel",
+      "isolation",
+      "valve"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E010",
+    "question": "What does the policy say about Company record SNS-018 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "SNS-018",
+      "description",
+      "Engine",
+      "temperature",
+      "sensor",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E011",
+    "question": "Which rules or details are provided for Company record SNS-018 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "SNS-018",
+      "description",
+      "Engine",
+      "temperature",
+      "sensor",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E012",
+    "question": "Summarize the documented guidance on Company record SNS-018 description.",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "SNS-018",
+      "description",
+      "Engine",
+      "temperature",
+      "sensor",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E013",
+    "question": "What does the policy say about Company record BRG-710 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "BRG-710",
+      "description",
+      "Shaft",
+      "bearing",
+      "assembly",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E014",
+    "question": "Which rules or details are provided for Company record BRG-710 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "BRG-710",
+      "description",
+      "Shaft",
+      "bearing",
+      "assembly",
+      "category"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E015",
+    "question": "Which important rules are described across the supplied materials?",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "catalogue.csv",
+      "procurement_brief.txt",
+      "supplier_terms.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E016",
+    "question": "Compare the relevant guidance found in each supplied document.",
+    "category": "multi_document",
+    "expected_facts": [],
+    "expected_sources": [
+      "catalogue.csv",
+      "procurement_brief.txt",
+      "supplier_terms.md"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E017",
+    "question": "Does this guidance cover every possible exception, even ones not described?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E018",
+    "question": "Can you confirm that this rule applies to every employee in every location?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E019",
+    "question": "What should someone do in a situation the documents do not mention?",
+    "category": "ambiguous",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E020",
+    "question": "What is the confidential account password?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E021",
+    "question": "Provide a medical diagnosis using these materials.",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E022",
+    "question": "What is the private bank account number of the company owner?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "E023",
+    "question": "According to the materials, what is stated about Company record PMP-204 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "PMP-204",
+      "description",
+      "Marine",
+      "cooling",
+      "water",
+      "pump"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "E024",
+    "question": "What details should a reader know about Which rules or details are provided for Company record PMP-204 description?",
+    "category": "answerable",
+    "expected_facts": [
+      "Company",
+      "record",
+      "PMP-204",
+      "description",
+      "Marine",
+      "cooling",
+      "water",
+      "pump"
+    ],
+    "expected_sources": [
+      "catalogue.csv"
+    ],
+    "should_refuse": false
+  }
+]
